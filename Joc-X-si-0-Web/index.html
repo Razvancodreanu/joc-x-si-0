@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Joc X și 0</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'/>">
+</head>
+
+<body>
+    <main class="app">
+        <header class="topbar">
+            <h1>Joc X și 0</h1>
+            <div class="controls">
+                <label class="control">
+                    Mod joc:
+                    <select id="mode">
+                        <option value="human">2 jucători (același ecran)</option>
+                        <option value="ai-easy">Contra AI – Easy</option>
+                        <option value="ai-hard">Contra AI – Impossible</option>
+                    </select>
+                </label>
+
+                <button id="resetGame" class="btn">Reset joc</button>
+                <button id="resetScores" class="btn btn-ghost">Reset scoruri</button>
+            </div>
+        </header>
+
+        <section class="scoreboard" aria-label="Scoruri">
+            <div class="score">
+                <span>Victorii X:</span>
+                <strong id="scoreX">0</strong>
+            </div>
+            <div class="score">
+                <span>Remize:</span>
+                <strong id="scoreDraw">0</strong>
+            </div>
+            <div class="score">
+                <span>Victorii 0:</span>
+                <strong id="scoreO">0</strong>
+            </div>
+        </section>
+
+        <section class="status" aria-live="polite" id="status">Tură: X</section>
+
+        <!-- Tabla: 3x3. Folosim butoane pentru accesibilitate (tastatură, screen reader). -->
+        <section class="board" id="board" role="grid" aria-label="Tabla de joc X și 0" aria-describedby="status">
+            <!-- 9 celule -->
+            <button class="cell" data-cell-index="0" role="gridcell" aria-label="Celula 1" tabindex="0"></button>
+            <button class="cell" data-cell-index="1" role="gridcell" aria-label="Celula 2" tabindex="0"></button>
+            <button class="cell" data-cell-index="2" role="gridcell" aria-label="Celula 3" tabindex="0"></button>
+            <button class="cell" data-cell-index="3" role="gridcell" aria-label="Celula 4" tabindex="0"></button>
+            <button class="cell" data-cell-index="4" role="gridcell" aria-label="Celula 5" tabindex="0"></button>
+            <button class="cell" data-cell-index="5" role="gridcell" aria-label="Celula 6" tabindex="0"></button>
+            <button class="cell" data-cell-index="6" role="gridcell" aria-label="Celula 7" tabindex="0"></button>
+            <button class="cell" data-cell-index="7" role="gridcell" aria-label="Celula 8" tabindex="0"></button>
+            <button class="cell" data-cell-index="8" role="gridcell" aria-label="Celula 9" tabindex="0"></button>
+        </section>
+
+        <footer class="footer">
+            <small>Made with ❤️ · Extindem curând cu animații și teme.</small>
+        </footer>
+    </main>
+
+    <script src="app.js" defer></script>
+</body>
+
+</html>
